@@ -22,16 +22,6 @@ lake build            # ライブラリと実行ファイルをビルド（定�
 lake exe lean_trial   # Hello, world!
 ```
 
-`lean_trial/LeanTrial/Basic.lean` に定理のサンプルがあります。
-VS Code で `.lean` ファイルを開くと Lean Infoview にゴールが表示されます。
-
-新しいプロジェクトを作る場合:
-
-```bash
-lake new MyProject                                            # 素の Lean
-lake +leanprover-community/mathlib4:lean-toolchain new MyMath math   # Mathlib 付き
-```
-
 ## 参考
 
 - Lean install: https://lean-lang.org/install/manual/
